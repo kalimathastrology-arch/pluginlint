@@ -4,8 +4,8 @@
     "submission-errors": {
       "title": "Plugin submission errors",
       "url": "https://developers.openai.com/plugins/deploy/submission-errors",
-      "hash": "cfe502a2864b41d025a963be2980d545c5b1a8468988466a849917109adead55",
-      "lastChanged": "2026-11-06"
+      "hash": "1bb26c45bdee6e9f87c7a75feaabd043bf14565009b10c474b38f62ef42ead2c",
+      "lastChanged": "2026-12-03"
     },
     "plugin-guidelines": {
       "title": "Plugin guidelines",
@@ -15,6 +15,29 @@
     }
   },
   "entries": [
+    {
+      "date": "2026-12-03",
+      "page": "submission-errors",
+      "title": "Plugin submission errors",
+      "url": "https://developers.openai.com/plugins/deploy/submission-errors",
+      "type": "change",
+      "hash": "1bb26c45bdee6e9f87c7a75feaabd043bf14565009b10c474b38f62ef42ead2c",
+      "prevHash": "cfe502a2864b41d025a963be2980d545c5b1a8468988466a849917109adead55",
+      "summary": "“Plugin submission errors” changed: 1 line(s) added, 2 removed. Review the limits on PluginLint’s rules page.",
+      "diff": {
+        "addedCount": 1,
+        "removedCount": 2,
+        "added": [
+          "For Agent Plugins, place plugin.json with a supported schema at the ZIP root. Codex and Claude packages use .codex-plugin/plugin.json and .claude-plugin/plugin.json, respectively, relative to the plugin root. |"
+        ],
+        "removed": [
+          "ZIP must contain root plugin.json with a supported Agent Plugins schema, .codex-plugin/plugin.json, .agent-plugin/plugin.json, or .claude-plugin/plugin.json at the root or in its single top-level directory. |",
+          ""
+        ],
+        "numbersAdded": [],
+        "numbersRemoved": []
+      }
+    },
     {
       "date": "2026-11-19",
       "page": "plugin-guidelines",
@@ -193,5 +216,5 @@
       "summary": "Started tracking “Plugin submission errors” (703 lines of text)."
     }
   ],
-  "updated": "2026-11-19"
+  "updated": "2026-12-03"
 }

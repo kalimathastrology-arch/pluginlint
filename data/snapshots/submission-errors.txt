@@ -182,7 +182,7 @@ Plugin manifest errors
 Name |
 Requirement |
 plugin_manifest_missing |
-ZIP must contain root plugin.json with a supported Agent Plugins schema, .codex-plugin/plugin.json, .agent-plugin/plugin.json, or .claude-plugin/plugin.json at the root or in its single top-level directory. |
+For Agent Plugins, place plugin.json with a supported schema at the ZIP root. Codex and Claude packages use .codex-plugin/plugin.json and .claude-plugin/plugin.json, respectively, relative to the plugin root. |
 plugin_manifest_not_file |
 Plugin manifest must be a regular JSON file. |
 plugin_manifest_unreadable |
